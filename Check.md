@@ -22,7 +22,8 @@ You say, "#check buffs"
 [Fellowship] Che de Eu says, "Buffs: 0 hours, 35 minutes, 59 seconds"
 ```
 
-
+### Variables Associated with `#check buffs`
+- [@CCCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#cccheckbuffsspell)
 
 ## `#check luminance`
 Check how much luminance each character has.
