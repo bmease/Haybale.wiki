@@ -21,7 +21,7 @@ You say, "#check buffs"
 [Fellowship] Che de Ma says, "Buffs: 0 hours, 36 minutes, 5 seconds"
 [Fellowship] Che de Eu says, "Buffs: 0 hours, 35 minutes, 59 seconds"
 ```
-### Options Associated with `#check buffs`
+### Variables Associated with `#check buffs`
 - [@CCCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#setting-cccheckbuffsspell)
 
 
