@@ -21,8 +21,7 @@ You say, "#check buffs"
 [Fellowship] Che de Ma says, "Buffs: 0 hours, 36 minutes, 5 seconds"
 [Fellowship] Che de Eu says, "Buffs: 0 hours, 35 minutes, 59 seconds"
 ```
-### Variables Associated with `#check buffs`
-- [@CCCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#setting-cccheckbuffsspell)
+
 
 
 ## `#check luminance`
@@ -34,6 +33,10 @@ You say, "#check luminance"
 [Fellowship] Che de Ma says, "Luminance: 41,769"
 [Fellowship] You say, "Luminance: 2,500,000"
 ```
+
+### Variables Associated with `#check luminance`
+- [@CCWarnLuminance](https://github.com/bmease/CheCommand/wiki/Variables#ccwarnluminance)
+
 
 ## `#check level`
 Check what level each character is.
