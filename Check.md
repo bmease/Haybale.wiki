@@ -22,9 +22,8 @@ You say, "#check buffs"
 [Fellowship] Che de Eu says, "Buffs: 0 hours, 35 minutes, 59 seconds"
 ```
 ### Options Associated with `#check buffs`
-| Variable | Default | Description |
-| -------- | ------- | ----------- |
-| @CCCheckBuffsSpell| `Jumping Mastery Self`| The spell used to check remaining time of buffs. This cannot be a spell that is in your suit since it will return a large value. |
+- [@CCCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#setting-cccheckbuffsspell)
+
 
 ## `#check luminance`
 Check how much luminance each character has.
