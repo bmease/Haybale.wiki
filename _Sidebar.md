@@ -15,7 +15,7 @@
 - Notifications
 
 # Commands
-* [Check](../Check)
+* [Check](https://github.com/bmease/CheCommand/wiki/Check)
 * Navto
 * Pickup
 * Give
@@ -28,6 +28,6 @@
 * Profiles
 * Killtasks
 * Flagging
-* [Face](../Face)
+* [Face](https://github.com/bmease/CheCommand/wiki/Face)
 * Jump
 * Version
