@@ -10,7 +10,7 @@ You say, "#give help"
 ```
 
 # `#give <item name> to <person name>`
-All characters give the item specified in <item name> to the person specified in <person name>
+All characters give the item specified in `<item name>` to the person specified in `<person name>`
 ```
 You say, "#give Legendary Key to Che de Pa"
 You think, "I can't find Che de Pa"
@@ -21,7 +21,7 @@ Che de Eu tells you, "Gave Legendary Key"
 ```
 
 # `#give <item name>`
-All characters give the item specified in <item name> to the person who issued the command.
+All characters give the item specified in `<item name>` to the person who issued the command.
 ```
 You say, "#give Legendary Key"
 You think, "I can't find Che de Pa"
