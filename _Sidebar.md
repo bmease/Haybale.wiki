@@ -15,7 +15,7 @@
 - Notifications
 
 # Commands
-* Check
+* [Check](../Check)
 * Navto
 * Pickup
 * Give
@@ -28,6 +28,6 @@
 * Profiles
 * Killtasks
 * Flagging
-* Face
+* [Face](../Face)
 * Jump
 * Version
