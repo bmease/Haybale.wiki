@@ -18,7 +18,7 @@
 * [Check](https://github.com/bmease/CheCommand/wiki/Check)
 * Navto
 * Pickup
-* Give
+* [Give](https://github.com/bmease/CheCommand/wiki/Give)
 * Pass
 * VTank Options
 * Echo
