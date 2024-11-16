@@ -95,3 +95,13 @@ Che de Ma tells you, "Finished turning"
 You think, "Turning Success"
 You think, "Finished turning"
 ```
+
+# `#face <heading>`
+Have all your characters face a specific heading. The heading is between 0-360 degrees.
+```
+[Fellowship] You say, "#face 180"
+Che de Eu tells you, "Finished turning"
+Che de Ma tells you, "Finished turning"
+You think, "Turning Success"
+You think, "Finished turning"
+```
