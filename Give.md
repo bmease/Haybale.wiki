@@ -5,8 +5,8 @@ The `#give` command has your characters give specific items to specific players/
 Display the help information for the give command.
 ```
 You say, "#give help"
-#give <item name> to <person name>: All characters give the item in invetory to the person.
-#give <item name>: All characters give the item in invetory to the person who issued the command.
+#give <item name> to <person name>: All characters give the item in inventory to the person.
+#give <item name>: All characters give the item in inventory to the person who issued the command.
 ```
 
 # `#give <item name> to <person name>`
