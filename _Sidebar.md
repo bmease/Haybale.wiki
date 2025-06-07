@@ -16,7 +16,7 @@
 
 # Commands
 * [Check](https://github.com/bmease/CheCommand/wiki/Check)
-* Count
+* [Count](https://github.com/bmease/CheCommand/wiki/Count)
 * Navto
 * Pickup
 * [Give](https://github.com/bmease/CheCommand/wiki/Give)
