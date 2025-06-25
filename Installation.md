@@ -1,5 +1,5 @@
 ## Installation
-1. Download the installer from latest releases.
+1. Download the `.exe` installer from [latest releases](https://github.com/bmease/Haybale/releases).
 2. Run the installer
 
 
