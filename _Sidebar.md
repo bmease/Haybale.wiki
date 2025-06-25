@@ -1,4 +1,4 @@
-# Installation
+# [Installation](https://github.com/bmease/CheCommand/wiki/Installation)
 
 # Interface
 * Main view
