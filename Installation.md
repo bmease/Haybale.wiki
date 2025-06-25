@@ -26,5 +26,26 @@
 3) Issue the command `#addchar Character Name` for any additional characters who should listen to your commands.
 4) Issue the command `#finish` when done to restart in normal mode.
 
+## ✨ Optional Setup
+
+### Add Hotkey Vital Toggle
+
+Haybale comes with the ability to toggle your vitals from a keypress. This allows the meta to continue running but you are no longer in combat. This is helpful when you want to run quickly run to one area. Toggle off vitals, run to where you want, toggle on vitals again. Your followers have Nav Boost Priority on and will stop fighting to follow you.
+
+![Haybale-Installer-Hotkey](https://github.com/user-attachments/assets/203f56a5-284b-4b59-a7fa-afcdfe6348b0)
+
+1. Click the `Virindi Hotkey System` icon.
+2. Scroll to `VTank Meta: HotkeyToggle` and select it.
+3. Click `Set` and press a key that you would like to toggle your vitals.
+
+### Pin all the Views
+Haybale comes with numerous views. They by default appear in the top left corner of your screen but you can pin them to specific location. Open each window and Pin them to your preferred location.
+
+1. Hold the `control` button to display the window borders and click the pin button.
+
+![Haybale-Installer-Pin](https://github.com/user-attachments/assets/b9a00a91-2f7d-4a28-a83b-6c4bed8fb529)
+
+![Haybale-Installer-Layout](https://github.com/user-attachments/assets/79be85ed-a8cb-4b00-9805-040975f9f067)
+
 
 ## 💡Tips and Tricks
