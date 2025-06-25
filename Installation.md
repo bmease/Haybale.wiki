@@ -1,6 +1,18 @@
 ## Installation
 1. Download the `.exe` installer from [latest releases](https://github.com/bmease/Haybale/releases).
 2. Run the installer
+3. Click `I accept the agreement` for the License Agreement
+4. Click `Next` on the Select Destination Location page since the Virindi Tank folder is already selected.
+
+> [!WARNING]  
+> If you have OneDrive installed your installation directory will be different. You Need to set the Installer destination to `C:\Users\<USER>\OneDrive\Documents\Decal Plugins` Notice the lack of the `Virindi Tank` subdirectory.
+
+5. Click `Yes` to confirm that the folder already exists
+
+![Haybale-Installer-Folder Exists](https://github.com/user-attachments/assets/5e14225f-2939-4b05-843c-eca333a6ec5e)
+
+6. Click `Next` to create the Haybale start menu folder.
+7. Click `Install` to install Haybale!
 
 
 ## Setup
