@@ -1,1 +1,1 @@
-Welcome to the CheCommand wiki!
+Welcome to the Haybale wiki!
