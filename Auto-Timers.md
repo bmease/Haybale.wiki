@@ -19,7 +19,7 @@ The `@AutoTimersMeta` variable holds the information about what metas run when. 
 | 1          | Minutes             | Number | `30` |
 | 2          | Seconds             | Number | `0`  |
 | 3          | AM or PM            | String | `AM` |
-| 4          | List of metas to run| List   | ```listcreate[`ExampleMeta1`, `ExampleMeta2`]``` |
+| 4          | List of metas to run without file extension | List   | ```listcreate[`ExampleMeta1`, `ExampleMeta2`]``` |
 
 ### Running a single meta at 11:00:00 AM
 ```/ub mexec listadd[@HBAutoTimersMetas, listcreate[11, 00, 00, `AM`, listcreate[`HaybaleNavChair`]]]```
