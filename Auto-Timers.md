@@ -48,6 +48,6 @@ Place this at the end of your meta to ensure it properly hands control back to H
 
 ## Notes
 - Times must be entered in 12-hour format with `AM` or `PM`.
-- Metas should be listed without the `.met` file extension.
+- Metas should be listed **without** the `.met` file extension.
 - The timer checks occur based on your system clock — make sure your computer's time is accurate.
 - You can add multiple timers to run different metas at different times.
