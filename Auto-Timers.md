@@ -5,13 +5,17 @@ Haybale allows you to schedule other metas to run automatically at specific time
 Auto timers are set to run by default. To change if they run or not set the variable `@HBAutoTimers`.
 
 ### Enable the Running of Auto Timers
-```/ub mexec @HBAutoTimers=true```
+```
+/ub mexec @HBAutoTimers=true
+```
 
 ### Disable the Running of Auto Timers
-```/ub mexec @HBAutoTimers=false```
+```
+/ub mexec @HBAutoTimers=false
+```
 
-## Adding a Meta to Run at a Certain Time
-The `@AutoTimersMeta` variable holds the information about what metas run when. It is a list with the following format:
+## How to Schedule a Meta to Run Automatically
+The `@HBAutoTimersMetas` variable holds the information about what metas run when. It is a list with the following format:
 
 | Position   | Value                 | Type | Example |
 | ---------- | --------------------- | ---- |-------: |
@@ -22,10 +26,25 @@ The `@AutoTimersMeta` variable holds the information about what metas run when. 
 | 4          | List of metas to run without file extension | List   | ```listcreate[`ExampleMeta1`, `ExampleMeta2`]``` |
 
 ### Running a single meta at 11:00:00 AM
-```/ub mexec listadd[@HBAutoTimersMetas, listcreate[11, 00, 00, `AM`, listcreate[`HaybaleNavChair`]]]```
+```
+/ub mexec listadd[@HBAutoTimersMetas, listcreate[11, 00, 00, `AM`, listcreate[`HaybaleNavChair`]]]
+```
 
 ### Running multiple metas at 12:15:00 PM
-```/ub mexec listadd[@HBAutoTimersMetas, listcreate[12, 15, 00, `PM`, listcreate[`HaybaleNavRecomp`, `HaybaleNavChair`]]]```
+```
+/ub mexec listadd[@HBAutoTimersMetas, listcreate[12, 15, 00, `PM`, listcreate[`HaybaleNavRecomp`, `HaybaleNavChair`]]]
+```
+
+## How to Return Control to Haybale After a Meta
+When your scheduled meta finishes its tasks, it should return control back to Haybale so that Haybale can continue managing timers and other metas. To help with this the following variable is set with the name of the calling meta: `$HBReturnMeta`. Haybale will handle loading the next scheduled meta if there is one available. There is no need for you to do anything but return to Haybale when you are done with your tasks.
+
+### Example of returning to Haybale
+```
+IF: Always
+		DO: ChatExpr {`/vt meta load `+$HBReturnMeta}
+```
+Place this at the end of your meta to ensure it properly hands control back to Haybale. Haybale will then automatically load the next scheduled meta if there is one.
+
 
 ## Notes
 - Times must be entered in 12-hour format with `AM` or `PM`.
