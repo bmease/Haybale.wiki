@@ -11,7 +11,7 @@
 
 # Features
 - Auto Portals
-- Auto Timers
+- [Auto Timers](https://github.com/bmease/Haybale/wiki/Auto-Timers)
 - Notifications
 
 # Commands
