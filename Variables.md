@@ -12,6 +12,28 @@
 /ub mexec @HBWarnLuminance=1000000
 ```
 
+## Lockpick
+
+### `@HBLockpickDisable`
+| Variable | Default | Description |
+| -------- | ------- | ----------- |
+| @HBLockpickDisable| `false`| If true do not attempt picking locks. |
+
+### `@HBLockpickSkill`
+| Variable | Default | Description |
+| -------- | ------- | ----------- |
+| @HBLockpickSkill| `false`| If true do not attempt picking locks. |
+
+### `@HBLockpickLimit`
+| Variable | Default | Description |
+| -------- | ------- | ----------- |
+| @HBLockpickLimit| `50`| Number of tries before stopping lockpicking. |
+
+### `@HBLockpicks`
+| Variable | Default | Description |
+| -------- | ------- | ----------- |
+| @HBLockpicks| ```listcreate[`Limitless Lockpick`, `Everlasting Lockpick`, `Carved Gemstone Lockpick`, ...]```| List of lockpicks in order of preference. |
+
 ## Misc.
 
 ### `@HBCheckBuffsSpell`
