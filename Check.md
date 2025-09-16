@@ -23,7 +23,7 @@ You say, "#check buffs"
 ```
 
 ### Variables Associated with `#check buffs`
-- [@CCCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#cccheckbuffsspell)
+- [@HBCheckBuffsSpell](https://github.com/bmease/CheCommand/wiki/Variables#hbcheckbuffsspell)
 
 ## `#check luminance`
 Check how much luminance each character has.
@@ -36,7 +36,7 @@ You say, "#check luminance"
 ```
 
 ### Variables Associated with `#check luminance`
-- [@CCWarnLuminance](https://github.com/bmease/CheCommand/wiki/Variables#ccwarnluminance)
+- [@HBWarnLuminance](https://github.com/bmease/CheCommand/wiki/Variables#hbwarnluminance)
 
 
 ## `#check level`
