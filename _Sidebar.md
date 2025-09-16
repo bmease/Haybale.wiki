@@ -20,6 +20,7 @@
 * Navto
 * [Pickup](https://github.com/bmease/CheCommand/wiki/Pickup)
 * [Give](https://github.com/bmease/CheCommand/wiki/Give)
+* [Giveall](https://github.com/bmease/CheCommand/wiki/Giveall)
 * Pass
 * VTank Options
 * Echo
