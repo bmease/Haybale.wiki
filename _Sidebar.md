@@ -29,7 +29,6 @@
 * Route
 * Profiles
 * Killtasks
-* Flagging
 * [Face](https://github.com/bmease/CheCommand/wiki/Face)
 * Jump
 * Version
