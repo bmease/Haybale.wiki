@@ -22,7 +22,7 @@
 ### `@HBLockpickSkill`
 | Variable | Default | Description |
 | -------- | ------- | ----------- |
-| @HBLockpickSkill| `false`| If true do not attempt picking locks. |
+| @HBLockpickSkill| `false`| Buffed skill a character needs to lockpick things. |
 
 ### `@HBLockpickLimit`
 | Variable | Default | Description |
